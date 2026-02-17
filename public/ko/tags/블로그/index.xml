@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>블로그 on Rex 블로그</title>
+    <link>http://localhost:1313/ko/tags/%EB%B8%94%EB%A1%9C%EA%B7%B8/</link>
+    <description>Recent content in 블로그 on Rex 블로그</description>
+    <generator>Hugo -- 0.155.3</generator>
+    <language>ko</language>
+    <lastBuildDate>Tue, 17 Feb 2026 18:00:00 +0900</lastBuildDate>
+    <atom:link href="http://localhost:1313/ko/tags/%EB%B8%94%EB%A1%9C%EA%B7%B8/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>안녕하세요, Hugo 블로그입니다!</title>
+      <link>http://localhost:1313/ko/posts/hello-world/</link>
+      <pubDate>Tue, 17 Feb 2026 18:00:00 +0900</pubDate>
+      <guid>http://localhost:1313/ko/posts/hello-world/</guid>
+      <description>&lt;h1 id=&#34;안녕하세요&#34;&gt;안녕하세요!&lt;/h1&gt;
+&lt;p&gt;이것은 IndieShout Hugo 블로그의 첫 번째 테스트 포스트입니다.&lt;/p&gt;
+&lt;h2 id=&#34;기능&#34;&gt;기능&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;✅ 다국어 지원 (한글/영문)&lt;/li&gt;
+&lt;li&gt;✅ PaperMod 테마&lt;/li&gt;
+&lt;li&gt;✅ GitHub Pages 배포&lt;/li&gt;
+&lt;li&gt;✅ 자동 번역&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;다음-단계&#34;&gt;다음 단계&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;AWS S3 이미지 업로드&lt;/li&gt;
+&lt;li&gt;GitHub Actions 자동 배포&lt;/li&gt;
+&lt;li&gt;Python으로 자동 게시&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+  </channel>
+</rss>
